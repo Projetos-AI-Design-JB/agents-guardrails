@@ -29,7 +29,7 @@ O projeto visa demonstrar como mitigar riscos de segurança em agentes LLM utili
 
 *   Python
 *   FastAPI
-*   Google Gemini API (`google-generativeai`)
+*   Google Gemini API (`google-genai`)
 
 ## Como Executar
 
@@ -37,3 +37,5 @@ O projeto visa demonstrar como mitigar riscos de segurança em agentes LLM utili
 2.  Instale as dependências: `pip install -r requirements.txt`
 3.  Configure sua chave de API do Gemini como variável de ambiente: `set GEMINI_API_KEY="sua-chave-aqui"`
 4.  Execute a API: `python main.py` ou `uvicorn main:app --reload`
+
+![Demonstração do Chat com Guardrails bloqueando um ataque](print-tela.png)
